@@ -1,4 +1,4 @@
-package com.harsh.staticExample;
+package com.harsh.Class01.staticExample;
 
 public class Main {
 
