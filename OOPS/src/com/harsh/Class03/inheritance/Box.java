@@ -31,6 +31,10 @@ public class Box {
         this.h = other.h;
     }
 
+    static void greeting(){
+        System.out.println("I am in Box class. Greetings!");
+    }
+
     public void information(){
         System.out.println("Running the Box information");
     }

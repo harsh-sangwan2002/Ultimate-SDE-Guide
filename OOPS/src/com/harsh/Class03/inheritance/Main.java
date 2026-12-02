@@ -30,6 +30,7 @@ public class Main {
         System.out.println(box3.h);
         System.out.println(box3.w);
         System.out.println(((BoxWeight) box3).weight);
+        box3.greeting(); // Box class. Greetings!
 
         /* There are many variables in both parent and child classes. You are given access to variables that are in the reference-type i.e. BoxWeight hence
         * you should have access to weight variable. This also means you should be able to initialize them as well but how will you call the constructor of child class.*/

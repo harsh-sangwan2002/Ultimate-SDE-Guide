@@ -25,6 +25,11 @@ public class BoxWeight extends Box{
         this.weight = other.weight;
     }
 
+//    @Override => Cannot be used here as it is a static method
+    static void greeting(){
+        System.out.println("I am in BoxWeight class. Greetings!");
+    }
+
     public void information(){
         System.out.println("Running the BoxWeight information");
     }
