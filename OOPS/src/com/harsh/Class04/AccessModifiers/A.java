@@ -9,6 +9,9 @@ public class A {
     protected int[] arr;
     public ArrayList<Integer> list;
 
+    public A() {
+    }
+
     public A(int num, String name){
         this.num = num;
         this.name = name;
@@ -16,6 +19,11 @@ public class A {
         this.list = new ArrayList<>();
     }
 
-    public A() {
+    public int getNum(){
+        return this.num;
+    }
+
+    public void setNum(int num){
+        this.num = num;
     }
 }
