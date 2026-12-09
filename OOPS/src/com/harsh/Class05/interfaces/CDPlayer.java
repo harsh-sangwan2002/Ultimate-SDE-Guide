@@ -4,11 +4,11 @@ public class CDPlayer implements Media{
 
     @Override
     public void start() {
-        System.out.println("I start CDPlayer like a normal car.");
+        System.out.println("I started CDPlayer like a normal car.");
     }
 
     @Override
     public void stop() {
-        System.out.println("I stop CDPlayer like a normal car.");
+        System.out.println("I stopped CDPlayer like a normal car.");
     }
 }
